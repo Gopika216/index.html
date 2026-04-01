@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Look Beauty Studio | Professional Salon</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #fff0f5; color: #333; }
+        header { background-color: #ff69b4; color: white; padding: 2rem; text-align: center; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+        .container { padding: 2rem; max-width: 800px; margin: auto; background: white; border-radius: 8px; margin-top: 20px; }
+        h1 { margin: 0; font-size: 2.5rem; }
+        .services { display: flex; justify-content: space-around; margin-top: 20px; }
+        .service-card { border: 1px solid #ffb6c1; padding: 15px; border-radius: 10px; width: 30%; text-align: center; transition: 0.3s; }
+        .service-card:hover { background-color: #ffe4e1; transform: scale(1.05); }
+        footer { text-align: center; padding: 20px; color: #888; font-size: 0.9rem; }
+        .btn { display: inline-block; background: #ff69b4; color: white; padding: 10px 20px; text-decoration: none; border-radius: 5px; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>✨ Look Beauty Studio ✨</h1>
+    <p>Enhancing your natural beauty every day</p>
+</header>
+
+<div class="container">
+    <h2>Welcome to Our Studio</h2>
+    <p>Ansible moolama deploy panna patta "Look Beauty Studio" website idhu. Inga unga azhagai nanraaga paramarikka ellam vasadhigalum irukku.</p>
+    
+    <div class="services">
+        <div class="service-card">
+            <h3>Hair Styling</h3>
+            <p>Trending cuts & colors</p>
+        </div>
+        <div class="service-card">
+            <h3>Facial</h3>
+            <p>Glowing skin treatment</p>
+        </div>
+        <div class="service-card">
+            <h3>Bridal</h3>
+            <p>Special day makeover</p>
+        </div>
+    </div>
+
+    <center><a href="#" class="btn">Book Appointment</a></center>
+</div>
+
+<footer>
+    &copy; 2026 Look Beauty Studio | Deployed via Ansible Automation
+</footer>
+
+</body>
+</html>
